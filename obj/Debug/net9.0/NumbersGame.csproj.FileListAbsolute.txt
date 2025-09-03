@@ -1,0 +1,14 @@
+C:\ProjectSkola\NumbersGame\bin\Debug\net9.0\NumbersGame.exe
+C:\ProjectSkola\NumbersGame\bin\Debug\net9.0\NumbersGame.deps.json
+C:\ProjectSkola\NumbersGame\bin\Debug\net9.0\NumbersGame.runtimeconfig.json
+C:\ProjectSkola\NumbersGame\bin\Debug\net9.0\NumbersGame.dll
+C:\ProjectSkola\NumbersGame\bin\Debug\net9.0\NumbersGame.pdb
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\NumbersGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\NumbersGame.AssemblyInfoInputs.cache
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\NumbersGame.AssemblyInfo.cs
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\NumbersGame.csproj.CoreCompileInputs.cache
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\NumbersGame.dll
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\refint\NumbersGame.dll
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\NumbersGame.pdb
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\NumbersGame.genruntimeconfig.cache
+C:\ProjectSkola\NumbersGame\obj\Debug\net9.0\ref\NumbersGame.dll
